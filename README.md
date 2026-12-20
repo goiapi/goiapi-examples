@@ -39,6 +39,7 @@ Auth: `Authorization: Bearer <key>` or `x-api-key: <key>`. Error codes: https://
 ## Links
 
 - Docs: https://goiapi.com/docs/bat-dau-nhanh
+- Security & trust: https://goiapi.com/an-toan
 - Privacy: https://goiapi.com/bao-mat
 - Support (Telegram): https://goiapi.com/lien-he
 
